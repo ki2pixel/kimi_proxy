@@ -2,7 +2,7 @@
   "mcpServers": {
     "filesystem-agent": {
       "timeout": 60,
-      "command": "python3",
+      "command": "/home/kidpixel/kimi-proxy/venv/bin/python",
       "args": [
         "/home/kidpixel/kimi-proxy/scripts/mcp_bridge.py",
         "filesystem-agent"
@@ -32,7 +32,7 @@
     },
     "ripgrep-agent": {
       "timeout": 60,
-      "command": "python3",
+      "command": "/home/kidpixel/kimi-proxy/venv/bin/python",
       "args": [
         "/home/kidpixel/kimi-proxy/scripts/mcp_bridge.py",
         "ripgrep-agent"
@@ -62,7 +62,7 @@
     },
     "shrimp-task-manager": {
       "timeout": 60,
-      "command": "python3",
+      "command": "/home/kidpixel/kimi-proxy/venv/bin/python",
       "args": [
         "/home/kidpixel/kimi-proxy/scripts/mcp_bridge.py",
         "shrimp-task-manager"
